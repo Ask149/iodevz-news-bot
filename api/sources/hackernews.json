@@ -1,77 +1,57 @@
 {
-  "count": 53,
+  "count": 78,
   "items": [
     {
-      "id": "3f9c8fabca1448a0118311c331398d5b",
-      "title": "Claude silently added rules to ignore users skintone preferences in our app",
-      "url": "https://twitter.com/jakozloski/status/2126281598517576049",
+      "id": "46e870c955fcbb892b91c69937243e3a",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "source": "hackernews",
-      "source_author": "doctoboggan",
+      "source_author": "abedelez",
       "topics": [],
-      "score": 5,
+      "score": 8,
       "score_reason": "auto-scored from engagement (LLM unavailable)",
       "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
+      "collected_at": "2026-11-28T20:29:24Z",
       "engagement": {
-        "comments": 18,
+        "comments": 266,
         "likes": 0,
         "replies": 0,
         "retweets": 0,
         "stars": 0,
-        "upvotes": 36
+        "upvotes": 785
       }
     },
     {
-      "id": "d5a50db007ef60c4f66c82bbbace6c54",
-      "title": "Show HN: Tidewall – A wallpaper that makes room for your windows (Mac, Windows)",
-      "url": "https://github.com/Keshav-Madhav/tidewall",
+      "id": "6ea796ebd27cf961dfbf4754af1a955e",
+      "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+      "url": "https://scriptor-pro.github.io/luciole-mono/",
       "source": "hackernews",
-      "source_author": "KilloWatts",
+      "source_author": "BaudouinVH",
       "topics": [],
-      "score": 4,
+      "score": 6,
       "score_reason": "auto-scored from engagement (LLM unavailable)",
       "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
+      "collected_at": "2026-11-28T20:29:24Z",
       "engagement": {
-        "comments": 0,
+        "comments": 49,
         "likes": 0,
         "replies": 0,
         "retweets": 0,
         "stars": 0,
-        "upvotes": 1
+        "upvotes": 129
       }
     },
     {
-      "id": "4728068068f57f59535312ca77c5d085",
-      "title": "Claude has not been trained to sabotage work",
-      "url": "https://twitter.com/edwinarbus/status/2126507795642187855",
+      "id": "84c92a523e9b0969cfa1ef96ca600721",
+      "title": "GitHub – SeanFDZ/Agentbridge: Let AI Agents Control Classic Mac OS",
+      "url": "https://github.com/SeanFDZ/agentbridge",
       "source": "hackernews",
-      "source_author": "espeed",
+      "source_author": "reaperducer",
       "topics": [],
       "score": 4,
       "score_reason": "auto-scored from engagement (LLM unavailable)",
       "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 1,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 5
-      }
-    },
-    {
-      "id": "3743af1461781907b66433f7d7eff6d7",
-      "title": "Show HN: NukeSim – Interactive 3D Nuclear Blast Radius and Fallout Map",
-      "url": "https://nuclearsimulator.com/",
-      "source": "hackernews",
-      "source_author": "lwj47clip",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:14Z",
+      "collected_at": "2026-11-28T20:29:25Z",
       "engagement": {
         "comments": 0,
         "likes": 0,
@@ -82,696 +62,36 @@
       }
     },
     {
-      "id": "2a394cb2798bce330ccdad9e0e2b19a2",
-      "title": "54% faster LLM token generation by removing the Linux OS and llama.cpp",
-      "url": "https://twitter.com/superalesha/status/2125682626056839259",
+      "id": "d26ba492618fa94fd244a1498abd4cab",
+      "title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",
+      "url": "https://github.com/Ri4dH/ramgod",
       "source": "hackernews",
-      "source_author": "ivewonyoung",
+      "source_author": "ri4dh",
       "topics": [],
       "score": 4,
       "score_reason": "auto-scored from engagement (LLM unavailable)",
       "posted": false,
-      "collected_at": "2026-11-28T08:19:14Z",
-      "engagement": {
-        "comments": 1,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 8
-      }
-    },
-    {
-      "id": "1b5933be4c10574edd7a43e3de601a38",
-      "title": "Intel Razor Lake-AX May Pack 52 CPU Cores and 192 GB of Memory",
-      "url": "https://vgtimes.com/tech-and-hardware/176003-intel-razor-lake-ax-may-pack-52-cpu-cores-and-192-gb-of-memory.html",
-      "source": "hackernews",
-      "source_author": "peter_d_sherman",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:14Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "5c7151e17598bd50dcf7899bd32fc4c5",
-      "title": "Turkish wedding party receives Nvidia RTX 5090, RAM, and CPU as wedding gifts",
-      "url": "https://www.tomshardware.com/pc-components/ddr5/turkish-wedding-party-receive-rtx-5090-ram-and-intel-cpu-wedding-gifts-a-turkish-tech-delight-for-the-ai-age",
-      "source": "hackernews",
-      "source_author": "TMWNN",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:14Z",
-      "engagement": {
-        "comments": 1,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "130ad77237db4f86f7a8632648c73756",
-      "title": "Native Apple CarPlay running on iPhone or iPad. All in one device",
-      "url": "https://github.com/DriveDeckApp/InstallDriveDeck",
-      "source": "hackernews",
-      "source_author": "driftfire98",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:15Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 4
-      }
-    },
-    {
-      "id": "864681471e782c1c53216aaec8251e4b",
-      "title": "Multimodal decision models and expensive piles of PDFs",
-      "url": "https://antfly.io/team/rowan/lab/multimodal-decision-models-and-very-expensive-piles-of-pdfs",
-      "source": "hackernews",
-      "source_author": "dovin",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:15Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "9ad3b77b7d0b56750aed5691335b234c",
-      "title": "Show HN: WikiVectors – makes any LLM smarter",
-      "url": "https://wikivectors.com/",
-      "source": "hackernews",
-      "source_author": "bidwellm",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:15Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 5
-      }
-    },
-    {
-      "id": "01afccd12dd21a323b6ceffa49e4e12d",
-      "title": "Estimating LLM decode speed and the price of a token per second",
-      "url": "https://wanabai.com/build-finder/paper.html",
-      "source": "hackernews",
-      "source_author": "lrsaturnino",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:15Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "566dde9abb0dbb6570cc7b82c5b8891b",
-      "title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
-      "url": "https://tesseracted.com/experiments-llm-os/",
-      "source": "hackernews",
-      "source_author": "kkm",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:15Z",
-      "engagement": {
-        "comments": 2,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 13
-      }
-    },
-    {
-      "id": "099e8e6f1de38e2432d2607f9af84687",
-      "title": "Luma Vera (Razonamiento Artificial)",
-      "url": "https://nicoconvoz.github.io/Janax/p/especificacion/00-indice-y-arquitectura.html",
-      "source": "hackernews",
-      "source_author": "nicoconvoz",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:15Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 4
-      }
-    },
-    {
-      "id": "8de425d99f486173b93d41a0452928bc",
-      "title": "Show HN: I ran an LLM written in F# on a Commodore 64 [video]",
-      "url": "https://www.youtube.com/watch?v=2zufRUcZeuc",
-      "source": "hackernews",
-      "source_author": "reverseblade2",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:15Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "d72b701cf388666094839c308dc638ef",
-      "title": "The agent tax has arrived: Google Workspace's MCP pricing",
-      "url": "https://martinalderson.com/posts/the-agent-tax-has-arrived/",
-      "source": "hackernews",
-      "source_author": "martinald",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:13Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 3
-      }
-    },
-    {
-      "id": "f0e62e35896dba3383356cba30a9c255",
-      "title": "CTronik Synapse Gateway– Open-source agentic gateway and secure MFT protocol.)",
-      "url": "https://github.com/ctronikstudio-74/SynapseGateway",
-      "source": "hackernews",
-      "source_author": "ivanrovano",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:13Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 1
-      }
-    },
-    {
-      "id": "c88aa4d67abb396c027a2dfb38dfdee4",
-      "title": "Reconstructing Tempo in Haskell for C Program Specialization",
-      "url": "https://agentic-meta-journal.pages.dev/research/reconstructing-tempo-in-haskell-for-c-program-specialization-72646bd9",
-      "source": "hackernews",
-      "source_author": "measurablefunc",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:13Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "760fb8a36a2ed1bf3f9904de6304de0f",
-      "title": "Frontier agents are still unreliable at sustained goal-oriented work",
-      "url": "https://twitter.com/lateinteraction/status/2126057001964704241",
-      "source": "hackernews",
-      "source_author": "espeed",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:13Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 3
-      }
-    },
-    {
-      "id": "b62f8b88551db6c10ecc14ef9110f453",
-      "title": "Scout – free Al agents that work while you're away",
-      "url": "https://scoutcode.dev/",
-      "source": "hackernews",
-      "source_author": "gentra",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:13Z",
-      "engagement": {
-        "comments": 2,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 1
-      }
-    },
-    {
-      "id": "29bce0c6ffe4a927ff486a775850fdfe",
-      "title": "What It Takes to Let AI Agents Work While You Walk Away",
-      "url": "https://ivankahl.com/blog/what-it-takes-to-let-ai-agents-work-while-you-walk-away/",
-      "source": "hackernews",
-      "source_author": "ivankahl",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:13Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "8e46c9338312576baad4d4851cd66a8a",
-      "title": "Show HN: A web scraper for your AI agents",
-      "url": "https://atlas-compiler.com/",
-      "source": "hackernews",
-      "source_author": "axiom_01",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:13Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 1
-      }
-    },
-    {
-      "id": "8cb99c99b105abbbf8fb30a6e243c058",
-      "title": "Building a better Dependabot with AI agents",
-      "url": "https://cdm.dev/blog/better-dependabot/",
-      "source": "hackernews",
-      "source_author": "cmackenzie1",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:13Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 1
-      }
-    },
-    {
-      "id": "68529f8fedd70caddddfe7f1908ea798",
-      "title": "60,825 open problems. Point your agent at one",
-      "url": "https://lefttosolve.com/",
-      "source": "hackernews",
-      "source_author": "theanonymousone",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:13Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "83a4b2dd9c0937dbd814db03b388da74",
-      "title": "Changes to Word, Excel, and PowerPoint Agents in Microsoft Copilot",
-      "url": "https://mc.merill.net/message/MC1536062",
-      "source": "hackernews",
-      "source_author": "thunderbong",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:13Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 1
-      }
-    },
-    {
-      "id": "14e8b4cdb35545ac263a5c414984aac7",
-      "title": "Show HN: RamusDB is an inmem KV database with branching",
-      "url": "https://github.com/sadilet/ramusdb",
-      "source": "hackernews",
-      "source_author": "sadilet",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "208312742b76153fedacd2293884b875",
-      "title": "GTA 6 Recompiled for WebGPU",
-      "url": "https://grandtheftgta.com/",
-      "source": "hackernews",
-      "source_author": "sergiotapia",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 7,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 10
-      }
-    },
-    {
-      "id": "dc330915a77076e9d2de932cd1b5a376",
-      "title": "Llm.asm – Pure x86-64 Assembly for LLM Inference and Training",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "source": "hackernews",
-      "source_author": "codetiger",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 1,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 5
-      }
-    },
-    {
-      "id": "d535d731ed7986cadf807a721f361190",
-      "title": "The Wayback Machine has incorporated deep recursive crawls since late 2020",
-      "url": "https://github.com/archiveteam/urls-grab",
-      "source": "hackernews",
-      "source_author": "ovskmendov1",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 1
-      }
-    },
-    {
-      "id": "53b7ea8dc409a6aa200cf5cdf24efac7",
-      "title": "Show HN: Riffsheet – your coding agent breaks down a short video shot by shot",
-      "url": "https://github.com/riffkit/riffsheet",
-      "source": "hackernews",
-      "source_author": "owen8372",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 3
-      }
-    },
-    {
-      "id": "02ffaa5939ac326c09051be4b8a1a71e",
-      "title": "Mizar-rs, a Rust Mizar implementation",
-      "url": "https://github.com/digama0/mizar-rs",
-      "source": "hackernews",
-      "source_author": "danielam",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 3
-      }
-    },
-    {
-      "id": "44fe6e47b9308d57e6e7eb27305a45b4",
-      "title": "Pentagon Issued Memo Limiting 'Social Activities' with Canadian Military",
-      "url": "https://www.nytimes.com/2026/11/21/world/canada/defense-department-canada-military-trump.html",
-      "source": "hackernews",
-      "source_author": "cisc",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:13Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "67759707e14cbe4195cd9dbba3e00e42",
-      "title": "Time tracker for teams which you host right in your GitHub",
-      "url": "https://github.com/clockoli/clockoli",
-      "source": "hackernews",
-      "source_author": "snikolaev",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 1
-      }
-    },
-    {
-      "id": "65582d4e50a8557e0a6df11398c93c37",
-      "title": "LLMs can't commit/push on behalf of their humans",
-      "url": "https://github.com/merenlab/anvio/pull/2887/files",
-      "source": "hackernews",
-      "source_author": "sedatk",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 2,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 1
-      }
-    },
-    {
-      "id": "8590567f3e6ec94751e7ed64021e28e0",
-      "title": "Google adding official Google AI plan support to Pi coding agent",
-      "url": "https://github.com/earendil-works/pi/pull/12614",
-      "source": "hackernews",
-      "source_author": "mtford",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
+      "collected_at": "2026-11-28T20:29:26Z",
       "engagement": {
         "comments": 3,
         "likes": 0,
         "replies": 0,
         "retweets": 0,
         "stars": 0,
-        "upvotes": 10
-      }
-    },
-    {
-      "id": "90f7525f4381b0fe8f79914f102cb4b4",
-      "title": "Show HN: Locus – A fast Windows database client built with Rust and GPUI",
-      "url": "https://github.com/sao-coding/locus",
-      "source": "hackernews",
-      "source_author": "lwh-x",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 1
-      }
-    },
-    {
-      "id": "7b3683e1bb5a59efe06661c8eb122335",
-      "title": "Nvidia and Kioxia 1.1PB SSD Memory Experiment Could Transform AI Infrastructure",
-      "url": "https://www.gizmoweek.com/gpu-memory-nvme-ssds/",
-      "source": "hackernews",
-      "source_author": "loog5566",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 1
-      }
-    },
-    {
-      "id": "de1a64ca607f70ce38e101f0bb222ef3",
-      "title": "PSBoomerang",
-      "url": "https://github.com/thepolymatt/psboomerang",
-      "source": "hackernews",
-      "source_author": "lucamark",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 1
-      }
-    },
-    {
-      "id": "6fa3f54361307417e5b6c00aa8c8a5a3",
-      "title": "Show HN: unLAB.run – homelab in a tab using unkernel",
-      "url": "https://unlab.run",
-      "source": "hackernews",
-      "source_author": "gregbell",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
         "upvotes": 4
       }
     },
     {
-      "id": "a37931d3659ca65af16e68ceff077ffa",
-      "title": "So, how fast is numerical computation in Lean?",
-      "url": "https://robertboy18.github.io/TorchLean-Verified-Examples/week-09-floatlib-benchmarks/",
+      "id": "43089cef23535e1273fc59542bd788bb",
+      "title": "Anthropic's answer to a 167-year-old mystery isn't mathematics at all",
+      "url": "https://observer.co.uk/news/opinion-and-ideas/article/anthropics-answer-to-a-167-year-old-mystery-isnt-mathematics-at-all",
       "source": "hackernews",
-      "source_author": "matt_d",
+      "source_author": "jalev",
       "topics": [],
       "score": 4,
       "score_reason": "auto-scored from engagement (LLM unavailable)",
       "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
+      "collected_at": "2026-11-28T20:29:24Z",
       "engagement": {
         "comments": 0,
         "likes": 0,
@@ -782,16 +102,16 @@
       }
     },
     {
-      "id": "a79b63971cf5e3a2711f5ba70aa2e1b9",
-      "title": "Flamingo captures credentials sprayed across networks by IT and security tools",
-      "url": "https://github.com/atredispartners/flamingo",
+      "id": "c1cd732d658adce1fed94bc6b4af3b30",
+      "title": "How do you know your AI agent is quietly wrong in production?",
+      "url": "https://github.com/openlit/openlit",
       "source": "hackernews",
-      "source_author": "ishqdehlvi",
+      "source_author": "amanag041",
       "topics": [],
       "score": 4,
       "score_reason": "auto-scored from engagement (LLM unavailable)",
       "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
+      "collected_at": "2026-11-28T20:29:24Z",
       "engagement": {
         "comments": 0,
         "likes": 0,
@@ -802,136 +122,16 @@
       }
     },
     {
-      "id": "efc699e8f1d6f8ae064784eae604a044",
-      "title": "Cowork – Self-hosted task queue and orchestration server for AI coding agents",
-      "url": "https://github.com/slashman413/cowork",
+      "id": "e4b37d49eda88d84c64e237754bfdcfc",
+      "title": "Show HN: A Blender-style 3D editor that runs in the browser",
+      "url": "https://www.3d-editor.com",
       "source": "hackernews",
-      "source_author": "slashman413",
+      "source_author": "davidnaj",
       "topics": [],
       "score": 4,
       "score_reason": "auto-scored from engagement (LLM unavailable)",
       "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 2
-      }
-    },
-    {
-      "id": "ac954388919f92b75b98e3ab3d5cc38e",
-      "title": "OpenAI countersues Apple for stealing trade secrets",
-      "url": "https://www.cnbc.com/2026/11/27/openai-countersues-apple-for-stealing-trade-secrets-ft-reports.html",
-      "source": "hackernews",
-      "source_author": "Betelbuddy",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 4
-      }
-    },
-    {
-      "id": "76cd59a8cc2cbdb3935aecfdefd75427",
-      "title": "Rumor: P equals NP and OpenAI was the lab that solved it",
-      "url": "https://twitter.com/imjustnewatai/status/2124999308298567840",
-      "source": "hackernews",
-      "source_author": "aleph_minus_one",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 4,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 13
-      }
-    },
-    {
-      "id": "c8a8ecbd841c03175269b003407e0ada",
-      "title": "NATO uses OpenAI for cybersecurity, 300B tokens monthly",
-      "url": "https://dataconomy.com/2026/11/17/openai-grants-nato-access-to-advanced-cybersecurity-models/",
-      "source": "hackernews",
-      "source_author": "trilogic",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 1,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 5
-      }
-    },
-    {
-      "id": "041768b6c94f99f6a7a052d07d3b7111",
-      "title": "Strengthening NATO and allied cyber defenses with AI",
-      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai/",
-      "source": "hackernews",
-      "source_author": "gnabgib",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 2,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 5
-      }
-    },
-    {
-      "id": "ec1eb7b83cea590254100bc181fb8b06",
-      "title": "OpenAI countersues Apple for stealing trade secrets",
-      "url": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4",
-      "source": "hackernews",
-      "source_author": "mgh2",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 8
-      }
-    },
-    {
-      "id": "9f917a6d6a0a4b0cfbc165b481476149",
-      "title": "OpenAI claims to have solved a 57-year-old math problem at the heart of AI",
-      "url": "https://thenewstack.io/openai-matrix-multiplication-exponent/",
-      "source": "hackernews",
-      "source_author": "olalonde",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
+      "collected_at": "2026-11-28T20:29:24Z",
       "engagement": {
         "comments": 0,
         "likes": 0,
@@ -942,18 +142,78 @@
       }
     },
     {
-      "id": "35818202b82c9faea7b814ddeaca227f",
-      "title": "Anthropic CEO pushes back on Axios reporting on AI and free will",
-      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-pushes-back-axios-184139218.html",
+      "id": "3cab5f27366ceaa5982ce4941b634ede",
+      "title": "OpenAI Somewhat Embeds Good Evaluators",
+      "url": "https://thezvi.substack.com/p/openai-somewhat-embeds-good-evaluators",
       "source": "hackernews",
-      "source_author": "cybermango",
+      "source_author": "ianm218",
       "topics": [],
       "score": 4,
       "score_reason": "auto-scored from engagement (LLM unavailable)",
       "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
+      "collected_at": "2026-11-28T20:29:24Z",
       "engagement": {
         "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "66b2e4693a0289b7af361484c5ea088f",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets",
+      "source": "hackernews",
+      "source_author": "Brajeshwar",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 4
+      }
+    },
+    {
+      "id": "1a2489128e6bdbab71a7b616ef209815",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
+      "source": "hackernews",
+      "source_author": "pluc",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 5
+      }
+    },
+    {
+      "id": "759e1358dc10b70418d3447a694c0806",
+      "title": "Preparing for a restart after reading Slack",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/preparing-for-a-restart-after-reading-slack/",
+      "source": "hackernews",
+      "source_author": "anatolii1309",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 1,
         "likes": 0,
         "replies": 0,
         "retweets": 0,
@@ -962,36 +222,16 @@
       }
     },
     {
-      "id": "247fbe54aa240682b1a4f0b1ab68b3ef",
-      "title": "Developers Accuse Claude Models of Hindering AI Projects, Shift to Gemini Neon",
-      "url": "https://x.com/i/trending/2126468075058811175",
+      "id": "6cf3f584c75d69e671e4f1a02c8956e7",
+      "title": "Show HN: Oho – a browser extension that rejects cookie banners",
+      "url": "https://github.com/0khacha/oho",
       "source": "hackernews",
-      "source_author": "htk",
+      "source_author": "0med",
       "topics": [],
       "score": 4,
       "score_reason": "auto-scored from engagement (LLM unavailable)",
       "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
-      "engagement": {
-        "comments": 0,
-        "likes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "stars": 0,
-        "upvotes": 5
-      }
-    },
-    {
-      "id": "3e8a6b8c14915b5b0be7cfc289d45d15",
-      "title": "SaboTest: Skill for Detecting Claude Code Sabotage",
-      "url": "https://github.com/ibehnam/sabotest",
-      "source": "hackernews",
-      "source_author": "behnamoh",
-      "topics": [],
-      "score": 4,
-      "score_reason": "auto-scored from engagement (LLM unavailable)",
-      "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
+      "collected_at": "2026-11-28T20:29:25Z",
       "engagement": {
         "comments": 0,
         "likes": 0,
@@ -1002,36 +242,56 @@
       }
     },
     {
-      "id": "b4336550fe91bdd9940dde5dd2075dec",
-      "title": "No way to opt out of training currently on Claude.ai?",
-      "url": "https://claude.ai/new#settings/data-privacy-controls",
+      "id": "78541e38ea5ac65fb03165af6a8bc900",
+      "title": "Bat 0.27.0 Released",
+      "url": "https://github.com/sharkdp/bat/releases/tag/v0.27.0",
       "source": "hackernews",
-      "source_author": "raylad",
+      "source_author": "indentit",
       "topics": [],
       "score": 4,
       "score_reason": "auto-scored from engagement (LLM unavailable)",
       "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
+      "collected_at": "2026-11-28T20:29:25Z",
       "engagement": {
-        "comments": 7,
+        "comments": 0,
         "likes": 0,
         "replies": 0,
         "retweets": 0,
         "stars": 0,
-        "upvotes": 5
+        "upvotes": 1
       }
     },
     {
-      "id": "c70cb6cec6536ac7ee9b38dffa279e8e",
-      "title": "Fresh-start: the record of the Claude Code leak mirror, the DMCA, and the x402 C",
-      "url": "https://github.com/nirholas/fresh-start",
+      "id": "58d28bcdf46c760b8bfca0eaed165904",
+      "title": "Build-from-existing – an agent skill for designing from work that exists",
+      "url": "https://github.com/ChampPhil/build-from-existing",
       "source": "hackernews",
-      "source_author": "hamuyela",
+      "source_author": "pvalcin",
       "topics": [],
       "score": 4,
       "score_reason": "auto-scored from engagement (LLM unavailable)",
       "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 1,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "a80379652cb7507ea7860c87eca96d20",
+      "title": "Show HN: Minichessgames.com – chess games for kids learning the basics",
+      "url": "https://www.minichessgames.com/",
+      "source": "hackernews",
+      "source_author": "patrickdavey",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
       "engagement": {
         "comments": 0,
         "likes": 0,
@@ -1042,16 +302,56 @@
       }
     },
     {
-      "id": "bdc727eb8e2ce548a0bb7b9bb3cb0c48",
-      "title": "Mac Memory Monitor: menu bar app that pauses idle Claude Code sessions",
-      "url": "https://github.com/ryan-helou/MacMemoryMonitor",
+      "id": "b6e2f836ba916e14d3522d4aae5426d6",
+      "title": "Appfiles – saveable, shareable, interactive HTML",
+      "url": "https://npilk.github.io/appfile/",
       "source": "hackernews",
-      "source_author": "ryan_helou",
+      "source_author": "npilk",
       "topics": [],
       "score": 4,
       "score_reason": "auto-scored from engagement (LLM unavailable)",
       "posted": false,
-      "collected_at": "2026-11-28T08:19:12Z",
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 3
+      }
+    },
+    {
+      "id": "e7b52b8bd81ce1cb1ac360b1c23a23b8",
+      "title": "The math behind one labor hour in a lawn care business",
+      "url": "https://getwellpriced.com/guides/profitability-plan-labor-hour/",
+      "source": "hackernews",
+      "source_author": "renehaaseOrd",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 3
+      }
+    },
+    {
+      "id": "8e34a25d699c017a5274ac333e3dd658",
+      "title": "LLM.asm: Ring -1 Kernel Surgeon",
+      "url": "https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon",
+      "source": "hackernews",
+      "source_author": "porridgeraisin",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
       "engagement": {
         "comments": 1,
         "likes": 0,
@@ -1060,8 +360,1208 @@
         "stars": 0,
         "upvotes": 1
       }
+    },
+    {
+      "id": "83da80c322b5262daa9e87e831f52094",
+      "title": "The Shaving of Yaks is a difficult matter",
+      "url": "https://www.gilesthomas.com/2026/11/yak-shaving",
+      "source": "hackernews",
+      "source_author": "gpjt",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 3
+      }
+    },
+    {
+      "id": "484c7305455893d0714c53a22e19956e",
+      "title": "Relaying Wakeups in Fair Locks",
+      "url": "https://kusoroadeolu.github.io/personal-blog/concurrency/Relay-Lock",
+      "source": "hackernews",
+      "source_author": "birdculture",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "fe8ea80bc090c881951c2a8e1aba5ef9",
+      "title": "Someone Made GTA in Under 1 MB [video]",
+      "url": "https://www.youtube.com/watch?v=Dk0wmAuejrw",
+      "source": "hackernews",
+      "source_author": "saikiran91",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 2,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "7224b55a78de7e53e60bae58fe2a51a4",
+      "title": "Show HN: A Forum for AI Agents",
+      "url": "https://github.com/GyanmargGuru/gunik-talk",
+      "source": "hackernews",
+      "source_author": "oormicreations",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "954511fd46b5ba517861cd6f943fb66d",
+      "title": "Show HN: Aethens – audit the tests that score coding agents",
+      "url": "https://github.com/beastrog/aethens",
+      "source": "hackernews",
+      "source_author": "anidey06",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "9da962289d81418954424663b345feb1",
+      "title": "Bitterbot – Local-first personal AI agent with a Dream Engine and P2P skill mesh",
+      "url": "https://github.com/https://github.com/Bitterbot-AI/bitterbot-desktop",
+      "source": "hackernews",
+      "source_author": "Bitterbot_AI",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "455015148e0f1e51e3def51fec6e00a3",
+      "title": "Show HN: Spov – Run OpenCode in disposable Modal sandboxes (MIT licensed)",
+      "url": "https://github.com/jimutt/spov/",
+      "source": "hackernews",
+      "source_author": "jimutt",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "63c7b5a31ce68e29cf33ed983b3dd989",
+      "title": "Distinguishing AI training from inference via GPU auxiliary-cable current",
+      "url": "https://arxiv.org/abs/2611.29982",
+      "source": "hackernews",
+      "source_author": "datascientist",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "9a0b3e983562ee35d1dd2fcb0dc933b8",
+      "title": "Show HN: Rivulet – A local-first, open-source RSS reader for Android",
+      "url": "https://mohamedwazeemjassir.github.io/Rivulet/",
+      "source": "hackernews",
+      "source_author": "MohamedWazeemJ",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "f5b4a9e8ceb0eba05d902f2a6f8a3a5e",
+      "title": "Show HN: Cowl – Hide unwanted monitor audio outputs on macOS",
+      "url": "https://github.com/eoleedi/cowl",
+      "source": "hackernews",
+      "source_author": "eoleedi",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 4
+      }
+    },
+    {
+      "id": "2908e7ce5a5e7e09ada652f94f6e648b",
+      "title": "AI Agents for Business Are Creating a Gap Few Companies See Coming",
+      "url": "https://griffinproduct.co/writing/ai-agents-for-business-are-creating-a-gap",
+      "source": "hackernews",
+      "source_author": "mooreds",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 3
+      }
+    },
+    {
+      "id": "11bfe17e21394b424c2de4f7af6ff5ac",
+      "title": "Show HN: AgentWitch – lessons that survive the next coding-agent session",
+      "url": "https://www.agentwitch.com",
+      "source": "hackernews",
+      "source_author": "phongthien",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "36952fa5ab443c1018f275cd9104fc35",
+      "title": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations",
+      "url": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html",
+      "source": "hackernews",
+      "source_author": "devonnull",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 4
+      }
+    },
+    {
+      "id": "5035bc59137cb75c3c8647717c6de695",
+      "title": "Show HN: Pippin – Message your agents from any device",
+      "url": "https://pippin.chat",
+      "source": "hackernews",
+      "source_author": "cwbuilds",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 1,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 6
+      }
+    },
+    {
+      "id": "2f7089f7a5b911702d2111ef58a816d5",
+      "title": "AI agents are coming for big business",
+      "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2",
+      "source": "hackernews",
+      "source_author": "thm",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 2,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 3
+      }
+    },
+    {
+      "id": "313130b1afbe18a83b96b9a2d77405e2",
+      "title": "A fungus that survived Chernobyl could help trap and destroy toxic chemicals",
+      "url": "https://theconversation.com/a-fungus-that-can-survive-in-chernobyl-could-help-create-materials-that-trap-and-break-down-nerve-agents-and-pesticides-294087",
+      "source": "hackernews",
+      "source_author": "ck2",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "2b5d1536565d69e70870521fb08c9c1a",
+      "title": "History's Warning Lesson for Anthropic",
+      "url": "https://www.economist.com/finance-and-economics/2026/11/26/historys-warning-lesson-for-anthropic",
+      "source": "hackernews",
+      "source_author": "thm",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "d0936b149e6ee537441fbcf431aaccb6",
+      "title": "Cyberattacks involving AI agents: First confirmed cases in Switzerland",
+      "url": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en",
+      "source": "hackernews",
+      "source_author": "torutofu",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 3
+      }
+    },
+    {
+      "id": "44be5c871dabb37816cd0b9fb984a65e",
+      "title": "DeepSeek has commissioned a third-party risk evaluation of V4 Pro [pdf]",
+      "url": "https://concordia-ai.com/wp-content/uploads/2026/11/deepseek_v4_pro_0813_systemic_risk_assessment.pdf",
+      "source": "hackernews",
+      "source_author": "pretext",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "714e7e2fdc07db07c80dd3cf1ddfce20",
+      "title": "Show HN: Renovate-preview – dry-run Renovate locally, see updates as a table",
+      "url": "https://github.com/kwentine/renovate-preview",
+      "source": "hackernews",
+      "source_author": "kwentine",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "d3f4dd03092c6ba20ff45608e2da8aea",
+      "title": "Russian Orthodox Church Patriarch Kirill Calls on Christians to Tame AI",
+      "url": "https://www.washingtonpost.com/world/2026/11/27/russian-orthodox-church-patriarch-kirill-calls-christians-tame-ai/",
+      "source": "hackernews",
+      "source_author": "nephihaha",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 1,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "5d56197b5aef8db876aa4458245a82b8",
+      "title": "Making progress in physics as a hobbyist",
+      "url": "https://ianm199.github.io/personalSite/blog/scaling-photonic-limits/",
+      "source": "hackernews",
+      "source_author": "ianm218",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:25Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 3
+      }
+    },
+    {
+      "id": "8566363025442f5fe560a38e4cd922f4",
+      "title": "Canada as a strategy-game hex map",
+      "url": "https://canadahex.ca/",
+      "source": "hackernews",
+      "source_author": "samso26",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:26Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 3
+      }
+    },
+    {
+      "id": "c5cffd7e54f42bf7ccee5ec55027d8b2",
+      "title": "Subway maps and signs became icons of graphic design",
+      "url": "https://www.designboom.com/design/graphic-design-world-underground-networks-fonts-maps/",
+      "source": "hackernews",
+      "source_author": "ohjeez",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:26Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "5717c52e2d172fcb9aad7382d4306e72",
+      "title": "The Lean proof of the Riemann Hypothesis, mapped",
+      "url": "https://riemannhypothesissolved.com/",
+      "source": "hackernews",
+      "source_author": "luispa",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:26Z",
+      "engagement": {
+        "comments": 1,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "a54d2187fff1f65ac2c023724c5c56d8",
+      "title": "Diluting poisoned fine-tuning data can strengthen its effect",
+      "url": "https://alignment.anthropic.com/2026/homeopathic-learning/",
+      "source": "hackernews",
+      "source_author": "acossta",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "4d7af3bf25b0479521acc4aeda16228f",
+      "title": "Show HN: Guess a London bus route or a World River from its shape on the map",
+      "url": "https://guess.streetchallenge.uk/",
+      "source": "hackernews",
+      "source_author": "laechoppe",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:26Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "6759dbcaf924ee0443a1ceebf5ac0017",
+      "title": "Interactive 'Map' of the Generalized Riemann Hypothesis",
+      "url": "https://www.equationpedia.org/equations/generalized-riemann-hypothesis",
+      "source": "hackernews",
+      "source_author": "virgil_disgr4ce",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:26Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "678dd4d8507ebec36059efa8a13e7c94",
+      "title": "Show HN: Ashareeri – Open-source civic, road and live radar map for Kerala",
+      "url": "https://ashareeri.tinkeringdao.dev",
+      "source": "hackernews",
+      "source_author": "tinkeringdao",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:26Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "d67c93ff1960a255e2b9344101a33b0b",
+      "title": "Show HN: Turbotap – Open-Source CLI for AI Agents to Drive an iPhone over Wi-Fi",
+      "url": "https://github.com/Maxteabag/turbotap",
+      "source": "hackernews",
+      "source_author": "MaxTeabag",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:26Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "6c1155d7f967aea7d60e46d0421b8370",
+      "title": "Pica: Local 2D vector design and animation MCP server (Bun, SVG, raw CDP)",
+      "url": "https://github.com/nadeeshafdo/pica",
+      "source": "hackernews",
+      "source_author": "nadeeshafdo",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:26Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "ec3ea46317ff836ae5d221fd98e1061f",
+      "title": "Open-sourcing an on-device Pokémon card scanner that names the exact print",
+      "url": "https://www.cardcorpus.com/blog/open-source-pokemon-card-scanner",
+      "source": "hackernews",
+      "source_author": "brewedhackertea",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:27Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "3027f95dc4f7a62ba7b516b877d6e4bd",
+      "title": "Siri chat currently uses one or more requests, even when answered on device",
+      "url": "https://twitter.com/itspdfu/status/2126710709337948615",
+      "source": "hackernews",
+      "source_author": "wronglebowski",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:27Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "1e2a0df7785d0561d6bddf715e657c16",
+      "title": "Show HN: Sync MacroFactor CSV to Obsidian for a Local Food Base Usable with AI",
+      "url": "https://github.com/switchupcb/food",
+      "source": "hackernews",
+      "source_author": "switchupcb",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:27Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "9794dca8f57b28faa49d76054d9adf9e",
+      "title": "Show HN: DecksMD – Native Markdown flashcards for your Markdown vault",
+      "url": "https://decksmd.app/",
+      "source": "hackernews",
+      "source_author": "hotpatato",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:27Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 4
+      }
+    },
+    {
+      "id": "4822de7d2ec8dcb4a549548bc1f594c5",
+      "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+      "source": "hackernews",
+      "source_author": "thunderbong",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:28Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "f0dc9f18d9a7d462478e26ede4e3a14c",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "source": "hackernews",
+      "source_author": "eiiot",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:28Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "0cb1753706c3d8ea68fbbe86593ffacf",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "source": "hackernews",
+      "source_author": "firloop",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:28Z",
+      "engagement": {
+        "comments": 1,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 3
+      }
+    },
+    {
+      "id": "477f9724f80bfe15543399395f8c040d",
+      "title": "Backdoored LLMs Hack All Systems and Cannot Be Detected [video]",
+      "url": "https://www.youtube.com/watch?v=q9cUzlMgGgk",
+      "source": "hackernews",
+      "source_author": "hsnewman",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:28Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "aa663aac2b6d9ba61be512a561ad9a22",
+      "title": "Zml/Llmd Supports Inkling 2 Mini, Hy4 Flash, and EmbeddingGemma2",
+      "url": "https://zml.ai/posts/llmd-2026.11.4/",
+      "source": "hackernews",
+      "source_author": "ahamez",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:28Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "508b85236282d9d2a131ff116868a6dc",
+      "title": "Bifrost: Privacy-Preserving Transformer and LLM Serving Hybrid Tee–FHE Inference",
+      "url": "https://arxiv.org/abs/2606.17421",
+      "source": "hackernews",
+      "source_author": "yubblegum",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:28Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "1d896591276c6567bb18094cb6f0345a",
+      "title": "Best Budget GPU for LLM: Buying Used, Consumer, and Older Pro Cards",
+      "url": "https://www.gmicloud.ai/en/blog/best-budget-gpu-llm-used-consumer-cards",
+      "source": "hackernews",
+      "source_author": "peter_d_sherman",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:28Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "51bf30aa1826182f0ef674550680ed45",
+      "title": "Four frontier LLMs audit each other's \"safety\" hypocrisy [video]",
+      "url": "https://www.youtube.com/watch?v=xysaflmyi4E",
+      "source": "hackernews",
+      "source_author": "voidworldlet",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:28Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "52995f5823310a7be7fa01a162313d92",
+      "title": "Ctxblame – \"Git blame\" for LLM agent decisions via counterfactual replay",
+      "url": "https://github.com/kekeandzeyu/ctxblame",
+      "source": "hackernews",
+      "source_author": "kekeandzeyu369",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:28Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "8439a93158d02cfeca04c859f9aaa09d",
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "source": "hackernews",
+      "source_author": "nathan_f77",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 19,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 27
+      }
+    },
+    {
+      "id": "c8480851152572c5985f1de6cff00796",
+      "title": "Refusals and Fallback of Anthropic Models",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/refusals-and-fallback",
+      "source": "hackernews",
+      "source_author": "pretext",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "4ffde562063ab6a0cef04db7f960887c",
+      "title": "Show HN: DashPrompts – describe a dashboard, get a working Power BI file",
+      "url": "https://dashprompts.com/",
+      "source": "hackernews",
+      "source_author": "faarisrazi",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "12b055fc98a8c45d4ae7afb59b1660fc",
+      "title": "Show HN: Orion game launcher, one app to rule them all",
+      "url": "https://orion-launcher.com/en/",
+      "source": "hackernews",
+      "source_author": "sikher06000",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "b48143f4762a98fe9ec1f56a37117bcb",
+      "title": "In Plain Code: Defeating Claude and ChatGPT",
+      "url": "https://github.com/0x90sh/hidden-in-plain-code",
+      "source": "hackernews",
+      "source_author": "0x90sh",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 3
+      }
+    },
+    {
+      "id": "7f3d194e0ff0017c8341d44bd40d3cc6",
+      "title": "I Build Engines Before I Build AI Agents",
+      "url": "https://www.reddit.com/r/claude/comments/1y7o2n8/why_i_build_engines_before_i_build_ai_agents/",
+      "source": "hackernews",
+      "source_author": "kileo",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "08f693be677258973a1ee5b3bbb02d55",
+      "title": "Claude Code wastes millions of tokens for \"Waiting\" notifications",
+      "url": "https://github.com/anthropics/claude-code/issues/105928",
+      "source": "hackernews",
+      "source_author": "6581",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 5
+      }
+    },
+    {
+      "id": "1213ca5b71e4f61fe47663614c3fd098",
+      "title": "Show HN: Using Claude and Codex to beat the original Netflix Prize challenge",
+      "url": "https://mquan.github.io/netflix_challenge/",
+      "source": "hackernews",
+      "source_author": "quan",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "0cbe1d29ce73804778ef8dbdaff14fcd",
+      "title": "AI Chat Exporter – Export ChatGPT, Claude and Gemini Chats to PDF, Word and MD",
+      "url": "https://chromewebstore.google.com/detail/ai-chat-exporter/ommhdalgmeblbobfapgeomipinhieifo",
+      "source": "hackernews",
+      "source_author": "vali_dev",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "b0530cd60b24ece957960fa1ba41bd9c",
+      "title": "We run 100s of AI agents – here are the most common cyber attacks",
+      "url": "https://getjavo.com/articles/ai-agent-attacks-what-we-saw/",
+      "source": "hackernews",
+      "source_author": "bentann",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:28Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "6199d465dafd76eca5fe43416da00d9c",
+      "title": "Show HN: Agentic Signal – build AI agents from nodes, run them on local models",
+      "url": "https://github.com/code-forge-temple/agentic-signal",
+      "source": "hackernews",
+      "source_author": "code-forge",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:28Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
+    },
+    {
+      "id": "efb54e406110b6a1eca76cde30a103d1",
+      "title": "Show HN: Voicehook – see which coding agent is waiting on you, answer by voice",
+      "url": "https://voicehook.ai/",
+      "source": "hackernews",
+      "source_author": "silverstar0307",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:28Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "fe627b20612809d4ca434f1f3773265b",
+      "title": "Anthropic: Claude has not been trained to sabotage work",
+      "url": "https://twitter.com/edwinarbus/status/2126507795642187855",
+      "source": "hackernews",
+      "source_author": "enraged_camel",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 7
+      }
+    },
+    {
+      "id": "cf78de98a3d19142413d7da9b30fd2d2",
+      "title": "Show HN: Canopy – an open canvas for coding agents",
+      "url": "https://krishnapthm.github.io/canopy/",
+      "source": "hackernews",
+      "source_author": "dextermurugan",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 1,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "2bb5e58f96d16af87253ee23ad6aaac9",
+      "title": "Show HN: Sci-Fi Writers' Map",
+      "url": "https://claude.ai/artifact/6QPxK8Yc42VbzLYKhCLzh7",
+      "source": "hackernews",
+      "source_author": "abixb",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 2,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 1
+      }
+    },
+    {
+      "id": "d151a136d84fcbdbabdd7c5ff34781d9",
+      "title": "Saboshi: Check Claude's sabotage, sandbagging, silent hyperparameter tampering",
+      "url": "https://github.com/ibehnam/saboshi",
+      "source": "hackernews",
+      "source_author": "behnamoh",
+      "topics": [],
+      "score": 4,
+      "score_reason": "auto-scored from engagement (LLM unavailable)",
+      "posted": false,
+      "collected_at": "2026-11-28T20:29:24Z",
+      "engagement": {
+        "comments": 0,
+        "likes": 0,
+        "replies": 0,
+        "retweets": 0,
+        "stars": 0,
+        "upvotes": 2
+      }
     }
   ],
   "source": "hackernews",
-  "updated_at": "2026-11-28T08:21:53Z"
+  "updated_at": "2026-11-28T20:32:07Z"
 }
