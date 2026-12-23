@@ -1,16 +1,5 @@
 {
   "daily_stats": {
-    "2026-11-22": {
-      "items_collected": 529,
-      "items_ranked": 205,
-      "items_posted": 0,
-      "by_source": {
-        "github": 306,
-        "hackernews": 223,
-        "reddit": 0,
-        "twitter": 0
-      }
-    },
     "2026-11-23": {
       "items_collected": 272,
       "items_ranked": 101,
@@ -342,19 +331,19 @@
       }
     },
     "2026-12-23": {
-      "items_collected": 287,
-      "items_ranked": 119,
+      "items_collected": 576,
+      "items_ranked": 225,
       "items_posted": 0,
       "by_source": {
-        "github": 157,
-        "hackernews": 130,
+        "github": 312,
+        "hackernews": 264,
         "reddit": 0,
         "twitter": 0
       }
     }
   },
-  "last_run": "2026-12-23T06:25:28.313288113Z",
-  "run_count": 770,
+  "last_run": "2026-12-23T14:13:26.81089054Z",
+  "run_count": 771,
   "total_posted": 0,
-  "updated_at": "2026-12-23T06:28:13Z"
+  "updated_at": "2026-12-23T14:16:29Z"
 }
